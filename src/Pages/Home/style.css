@@ -1,0 +1,105 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Page setup — no scrollbars on desktop */
+html, body {
+
+  overflow: hidden; /* hides both scrollbars */
+  background: #f9f9f9;
+}
+
+/* Grid Container */
+.gradientdivision {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  justify-content: center;
+  width: 100vw;
+  height: 100vh;
+  gap: 40px;
+  padding: 0 60px;
+  
+}
+
+/* Left Image Animation */
+.himg {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transform: translate(-120px, 80px);
+  opacity: 0;
+  animation: home 1.8s ease forwards;
+}
+
+@keyframes home {
+  0% {
+    transform: translate(-120px, 80px);
+    opacity: 0;
+  }
+  100% {
+    transform: translate(0, 0);
+    opacity: 1;
+  }
+}
+
+/* Right Text Animation */
+.text {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  transform: translate(120px, 0);
+  opacity: 0;
+  animation: text 1.8s ease forwards;
+  animation-delay: 0.2s;
+}
+
+@keyframes text {
+  0% {
+    transform: translate(120px, 0);
+    opacity: 0;
+  }
+  100% {
+    transform: translate(0, 0);
+    opacity: 1;
+  }
+}
+
+/* Image Styles */
+.homeimage,
+.textimage {
+  width: 500px;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.homeimage:hover,
+.textimage:hover {
+  transform: scale(1.05);
+}
+
+/* ✅ Responsive for mobile (enable vertical scroll only here) */
+@media (max-width: 768px) {
+  html, body {
+    overflow-y: auto; /* allow scroll on small screens */
+  }
+
+  .gradientdivision {
+    grid-template-columns: 1fr;
+    height: auto;
+    gap: 30px;
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  .homeimage,
+  .textimage {
+    width: 90%;
+  }
+}

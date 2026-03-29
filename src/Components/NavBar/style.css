@@ -1,0 +1,16 @@
+/* Optional: smooth padding and alignment */
+header {
+  transition: all 0.3s ease;
+}
+
+/* Make logo padding adjust on smaller devices */
+@media (max-width: 768px) {
+  header .flex.items-center.pl-3 {
+    padding-left: 12px;
+  }
+}
+
+/* Adjust text and icon spacing responsively */
+a.flex.items-center.gap-3 span {
+  font-size: clamp(16px, 2vw, 22px);
+}

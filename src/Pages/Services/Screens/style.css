@@ -1,0 +1,80 @@
+/* UIUX */
+.uiheader {
+  font-weight: 500;
+  font-size: 52px;
+  font-family: 'Venite Adoremus Regular';
+  color: #1c3643;
+}
+
+.uiux-left {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  justify-items: center;
+}
+
+.webimage {
+  position: absolute;
+  bottom: 0;
+  right: 10%;
+  color: #1c3643;
+  animation: webimage-up 1s ease-out;
+}
+
+/* Animation: moves the image smoothly from bottom to its position */
+@keyframes webimage-up {
+  0% {
+    bottom: -200px;
+    opacity: 0;
+  }
+  100% {
+    bottom: 0;
+    opacity: 1;
+  }
+}
+
+.webimage-Right {
+  position: absolute;
+  bottom: 0;
+  right: 10%;
+  color: #1c3643;
+  animation: webimage-right 1s ease-out;
+}
+
+/* Animation: moves the image smoothly from bottom to its position */
+@keyframes webimage-right {
+  0% {
+    right: -200px;
+    opacity: 0;
+  }
+  100% {
+    right: 10%;
+    opacity: 1;
+  }
+}
+.services {
+  position: absolute;
+  top: 150px;
+  left: 50px;
+  z-index: 1;
+  box-shadow: 0px 0px rgb(0, 0, 0);
+   animation: services-UP 1s ease-out;
+}
+@keyframes services-UP {
+  0% {
+    bottom: -200px;
+    opacity: 0;
+  }
+  100% {
+    bottom: 0;
+    opacity: 1;
+  }
+}
+
+
+.content {
+  padding-top: 10px;
+  font-weight: 500;
+  font-size: 30px;
+  font-family: 'Venite Adoremus Regular';
+  color: #000000B2;
+}

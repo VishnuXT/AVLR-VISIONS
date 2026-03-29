@@ -1,0 +1,172 @@
+.contact {
+  display: grid;
+  grid-template-columns: 1fr 5fr 5fr 1fr;
+}
+.contact-text-2 {
+  text-transform: uppercase;
+  font-family: "Venite Adoremus Regular";
+  font-weight: 400;
+  color: #1c3643;
+  font-size: 68px;
+}
+.contact-text-1 {
+  text-transform: uppercase;
+  font-family: "Venite Adoremus Regular";
+  font-weight: 400;
+  color: #1c3643;
+  font-size: 30px;
+}
+.contact-underline {
+  border-bottom: 8px solid #2a2a2a59;
+  border-radius: 5px;
+}
+.contact-text {
+  position: absolute;
+  top: 30%;
+  left: 10%;
+}
+.contact-text-3 {
+  text-transform: uppercase;
+  font-family: "Venite Adoremus Regular";
+  font-weight: 300;
+  padding-top: 25px;
+  color: #1e1e1e80;
+  font-size: 26px;
+}
+.contactus1 {
+  padding-top: 25px;
+  font-size: 20px;
+  font-family: "Venite Adoremus Regular";
+}
+.contactus2 {
+  font-size: 16px;
+  font-family: "Venite Adoremus Regular";
+  font-weight: 300;
+}
+.left-pad {
+  padding-left: 20px;
+}
+.left-pad1 {
+  padding-left: 30px;
+  color: rgb(0, 0, 0);
+}
+.gmail-link {
+  display: inline-block;
+  padding: 10px 20px;
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  border-radius: 5px;
+  font-family: "Venite Adoremus Regular";
+  font-size: 20px;
+  transition: background-color 0.3s;
+}
+/* Base placement — Desktop / Laptop */
+.contact img {
+  position: absolute;
+  right: 5%;
+  top: 60%; /* moved slightly lower */
+  transform: translateY(-50%);
+  width: 32vw; /* smaller size */
+  height: auto;
+  object-fit: contain;
+  z-index: 0; /* keeps image behind navbar/text */
+}
+
+/* Tablet screens */
+@media (max-width: 1024px) {
+  .contact img {
+    width: 38vw;
+    right: 3%;
+    top: 65%;
+  }
+}
+
+/* Small tablets / large phones */
+@media (max-width: 768px) {
+  .contact img {
+    width: 48vw;
+    right: 0;
+    top: 75%;
+  }
+}
+
+/* Mobile phones */
+@media (max-width: 480px) {
+  .contact img {
+    width: 60vw;
+    right: 0;
+    top: 85%;
+    transform: translateY(-40%);
+  }
+}
+/* ===== CONTACT ICONS ===== */
+.contact-icon {
+  width: clamp(16px, 3vw, 28px);
+  height: auto;
+  vertical-align: middle;
+  transition: transform 0.2s ease;
+}
+
+.contact-icon:hover {
+  transform: scale(1.1);
+}
+
+/* ===== CONTACT DETAILS CONTAINER ===== */
+.contactus1,
+.contactus2 {
+  display: flex;
+  align-items: center;
+  gap: 12px; /* space between icon and text */
+  font-family: "Venite Adoremus Regular";
+  flex-wrap: wrap;
+}
+
+/* Text sizes responsive */
+.contactus1 {
+  padding-top: 20px;
+  font-size: clamp(14px, 1.8vw, 20px);
+}
+
+.contactus2 {
+  font-size: clamp(13px, 1.6vw, 18px);
+}
+
+/* Email link styling */
+.gmail-link {
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  font-size: inherit;
+  transition: color 0.3s;
+}
+
+.gmail-link:hover {
+  color: #1c3643;
+}
+
+/* ===== MOBILE VIEW ===== */
+@media (max-width: 768px) {
+  .contact-text {
+    position: relative;
+    top: 20%;
+    left: 5%;
+    text-align: left;
+  }
+
+  .contactus1,
+  .contactus2 {
+    justify-content: flex-start;
+  }
+
+  .contact-icon {
+    width: clamp(14px, 5vw, 22px);
+  }
+}
+@media (max-width: 992px) {
+  .contactus1,
+  .contactus2 {
+    background-color: rgba(255, 255, 255, 0.85); /* soft white background */
+    border-radius: 10px;
+    padding: 10px 15px;
+    display: inline-block;
+  }
+}
